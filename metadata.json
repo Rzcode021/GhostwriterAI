@@ -1,0 +1,5 @@
+{
+  "name": "Ghostwriter AI",
+  "description": "A creative writing interface that analyzes images and ghostwrites opening paragraphs for stories, with AI narration.",
+  "requestFramePermissions": []
+}
